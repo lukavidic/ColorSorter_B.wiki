@@ -1,3 +1,9 @@
-Welcome to the ColorSorter_B wiki!
+## Komponente
 
-dummy text!!
+# servo motor 
+# ace tracking sensor
+# LED
+# taster
+# battery case
+# drvena konstrukcija
+
