@@ -14,8 +14,7 @@ The following components are currently available for use:
      - 1 ms corresponds to the leftmost position (-90°)
      - 1.5 ms corresponds to the middle position (0°)
      - 2 ms corresponds to the rightmost position (+90°).
-  - **Datasheet**:        
-https://robojax.com/learn/arduino/robojax-servo-sg90_datasheet.pdf?srsltid=AfmBOopD3Z5hOGWZ4VmRCwuKo6EJWqkDy6822h03Ap6qJvSnyEgBYcsb
+  - **Datasheet**: https://robojax.com/learn/arduino/robojax-servo-sg90_datasheet.pdf?srsltid=AfmBOopD3Z5hOGWZ4VmRCwuKo6EJWqkDy6822h03Ap6qJvSnyEgBYcsb
     
 
 - **Infrared Sensor**: Initially available, but not suitable for this project. The infrared sensor cannot be used for color detection, so it needs to be replaced with a color sensor.
