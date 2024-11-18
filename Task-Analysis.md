@@ -21,7 +21,7 @@ This section provides a detailed breakdown of the primary tasks required for the
   - Choosing a suitable protocol for Wi-Fi communication.
   - Designing an intuitive user interface for easy operation.
 
-## Task 3: Command-based device management (physical control)
+## Task 3: Physical control interface
 
 - The device will feature physical controls, allowing users to directly manage the system without relying on the PC application or Wi-Fi communication, through physical buttons.
 - **Physical Controls**:  
