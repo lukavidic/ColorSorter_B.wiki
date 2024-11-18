@@ -31,4 +31,4 @@ This section provides a detailed breakdown of the primary tasks required for the
   - The physical controls will be connected to the microcontroller, which will continuously monitor their states.  
   - Upon receiving a command, the microcontroller will execute predefined actions.
 - **Key Considerations**:
-- Reliable detection of button presses.
+  - Reliable detection of button presses.
