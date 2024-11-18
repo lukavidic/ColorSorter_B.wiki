@@ -13,13 +13,3 @@ The **Color_Sorter** project involves the following key components:
 2. A PC application enabling Wi-Fi communication and providing real-time process visualization and control.
 3. Command-based management for system functionality.
 
-## Wiki Structure
-This Wiki includes the following sections:
-- **Task Analysis**: Detailed breakdown of project tasks and their respective requirements.  
-- **System Design**: Architectural overview and hardware/software design decisions.  
-- **Implementation**: Step-by-step process of building and testing the system.  
-- **Results**: Performance evaluation and final outcomes.  
-- **Future Work**: Potential improvements and extensions.  
-
-Feel free to navigate through the sections for a comprehensive understanding of our project.
-
