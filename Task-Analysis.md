@@ -26,7 +26,7 @@ This section provides a detailed breakdown of the primary tasks required for the
 - The device will feature physical controls, allowing users to directly manage the system without relying on the PC application or Wi-Fi communication, through physical buttons.
 - **Physical Controls**:  
   - Buttons for starting and stopping the sorting process.  
-  - A reset button to restart the system if needed.
+  - A reset button to restart the system when it is required.
 - **Implementation**:  
   - The physical controls will be connected to the microcontroller, which will continuously monitor their states.  
   - Upon receiving a command, the microcontroller will execute predefined actions.
