@@ -1,3 +1,0 @@
-## Komponente
-
-* servo motor
