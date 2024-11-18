@@ -1,7 +1,6 @@
 # Color_Sorter_B Project Wiki
 
-## Welcome!
-This Wiki documents the development and implementation of the **Color_Sorter** project, undertaken as part of the **Microcontroller Systems** course. The project's primary objective is to design and build a system capable of sorting tiles of various colors into separate boxes, while providing real-time monitoring and control via a PC application.
+Welcome! This Wiki documents the development and implementation of the **Color_Sorter** project, undertaken as part of the **Microcontroller Systems** course. The project's primary objective is to design and build a system capable of sorting tiles of various colors into separate boxes, while providing real-time monitoring and control via a PC application.
 
 ## Team Members
 - **Nataša Miljević**  
