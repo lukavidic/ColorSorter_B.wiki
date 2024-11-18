@@ -9,9 +9,9 @@ The **Color_Sorter** project involves the following key components:
 3. Physical control for system operation.
 
 ## Team Members
-- **Nataša Miljević**  
-- **Ranko Mirosav**  
-- **Danilo Čiča**  
+- Nataša Miljević  
+- Ranko Mirosav 
+- Danilo Čiča  
 
 ## Wiki Structure
 This Wiki includes the following sections:
