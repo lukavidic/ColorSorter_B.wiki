@@ -15,7 +15,7 @@ The **Color_Sorter** project involves the following key components:
 
 ## Wiki Structure
 This Wiki includes the following sections:
-- **Task Analysis**: [Task Analysis](Task-Analysis)Detailed breakdown of project tasks and their respective requirements.  
+- [Task Analysis](Task-Analysis) : Detailed breakdown of project tasks and their respective requirements.  
 - **System Design**: Architectural overview and hardware/software design decisions.  
 - **Implementation**: Step-by-step process of building and testing the system.  
 - **Results**: Performance evaluation and final outcomes.  
