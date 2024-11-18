@@ -11,7 +11,7 @@ This Wiki documents the development and implementation of the **Color_Sorter** p
 The **Color_Sorter** project involves the following key components:
 1. Sorting tiles by their color using sensor-based detection.
 2. A PC application enabling Wi-Fi communication and providing real-time process visualization and control.
-3. Command-based management for system functionality.
+3. Physical control for system operation.
 
 ## Wiki Structure
 This Wiki includes the following sections:
