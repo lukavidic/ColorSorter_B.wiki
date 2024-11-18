@@ -2,16 +2,16 @@
 
 This Wiki documents the development and implementation of the **Color_Sorter** project, undertaken as part of the **Microcontroller Systems** course. The project's primary objective is to design and build a system capable of sorting tiles of various colors into separate boxes, while providing real-time monitoring and control via a PC application.
 
-## Team Members
-- **Nataša Miljević**  
-- **Ranko Mirosav**  
-- **Danilo Čiča**  
-
 ## Project Overview
 The **Color_Sorter** project involves the following key components:
 1. Sorting tiles by their color using sensor-based detection.
 2. A PC application enabling Wi-Fi communication and providing real-time process visualization and control.
 3. Physical control for system operation.
+
+## Team Members
+- **Nataša Miljević**  
+- **Ranko Mirosav**  
+- **Danilo Čiča**  
 
 ## Wiki Structure
 This Wiki includes the following sections:
