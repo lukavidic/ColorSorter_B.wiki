@@ -25,3 +25,17 @@ https://robojax.com/learn/arduino/robojax-servo-sg90_datasheet.pdf?srsltid=AfmBO
 - **Button**: Currently available for use as a physical control (e.g. for starting/stopping the sorting process). However, additional buttons may be required for other functionalities.
 
 - **Battery Case**: Used to power the system components.
+
+## Missing Components
+The following components are required to complete the system:
+
+- **Microcontroller**: The microcontroller is essential for controlling the system and processing inputs from sensors, buttons, and Wi-Fi communication.
+
+- **Color Sensor**: A color sensor is required to accurately detect the colors of the tiles to be sorted.
+  
+- **Wi-Fi Module**: If the selected microcontroller does not come with integrated Wi-Fi capabilities, an external Wi-Fi module will be required to establish communication between the device and the PC application.
+  
+- **Additional Button**: Reset mechanism for the microcontroller.
+
+## Key Design Considerations
+- **Power Requirements**: Sizing the battery pack to provide adequate power for all components, considering their voltage and current needs.
