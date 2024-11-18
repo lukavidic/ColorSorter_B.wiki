@@ -7,7 +7,7 @@ This section provides a detailed breakdown of the primary tasks required for the
 - The system must accurately detect the color of each tile.  
 - Tiles will be sorted into separate boxes based on their detected color.  
 - **Key Considerations**:
-  - Selection of appropriate color sensors.
+  - Selection of appropriate color sensor.
   - Ensuring precise and reliable detection.
   - Mechanical design for moving and sorting tiles efficiently.
 
