@@ -8,7 +8,7 @@ The **Color Sorter** project involves the following key components:
 2. A PC application enabling Wi-Fi communication and providing real-time process visualization and control.
 3. Physical control for system operation.
 
-## Team ColorSorter_B Members :
+## Team ColorSorter_B Members
 - Nataša Miljević  
 - Ranko Mirosav 
 - Danilo Čiča  
