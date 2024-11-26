@@ -14,7 +14,7 @@ The servo motor is responsible for moving the tiles into separate boxes after th
      - 1 ms corresponds to the leftmost position (-90°)
      - 1.5 ms corresponds to the middle position (0°)
      - 2 ms corresponds to the rightmost position (+90°).
-  - [Servo Motor Datasheet](docs/servo_datasheet.pdf)
+  - [Servo Motor Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/servo_datasheet.pdf)
   
 ## LED Light
 Used for status indication or visual cues during the sorting process. Its specific role will depend on the system's final design.
