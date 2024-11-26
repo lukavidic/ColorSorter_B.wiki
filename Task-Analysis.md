@@ -1,6 +1,4 @@
-# Task Analysis
-
-## Overview
+# Overview
 This section provides a detailed breakdown of the primary tasks required for the successful implementation of the **Color Sorter** project. Each task is analyzed to identify its functional and technical requirements.
 
 ## Task 1: Sorting tiles by color
