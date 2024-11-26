@@ -1,6 +1,8 @@
 # Overview
 This section provides a detailed breakdown of the primary tasks required for the successful implementation of the **Color Sorter** project. Each task is analyzed to identify its functional and technical requirements.
 
+# Tasks
+
 ## Task 1: Sorting tiles by color
 - The system must accurately detect the color of each tile.  
 - Tiles will be sorted into separate boxes based on their detected color.  
