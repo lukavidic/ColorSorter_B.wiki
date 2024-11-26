@@ -1,13 +1,11 @@
-# System Design
-
-## Overview
+# Overview
 This section provides an overview of the components used in the **Color Sorter** project. It includes the components currently available, those needed for system functionality, and the missing components that must be sourced.
 
-## Components
+# Components
 
-### Microcontroller
+## Microcontroller
 
-### Servo Motor
+## Servo Motor
 The servo motor is responsible for moving the tiles into separate boxes after they have been sorted by color. It is an essential part of the mechanical sorting process.
   - Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction).
     Operating voltage: 4.8 V (~5V)
@@ -18,21 +16,21 @@ The servo motor is responsible for moving the tiles into separate boxes after th
      - 2 ms corresponds to the rightmost position (+90°).
   - **Datasheet**: https://robojax.com/learn/arduino/robojax-servo-sg90_datasheet.pdf?srsltid=AfmBOopD3Z5hOGWZ4VmRCwuKo6EJWqkDy6822h03Ap6qJvSnyEgBYcsb
   
-### LED Light
+## LED Light
 Used for status indication or visual cues during the sorting process. Its specific role will depend on the system's final design.
 
-### Button
+## Button
 Currently available for use as a physical control (e.g. for starting/stopping the sorting process). However, additional buttons may be required for other functionalities.
 
-### Battery Case
+## Battery Case
 Used to power the system components.
 
-## Missing Components
+# Missing Components
 The following components are required to complete the system:
 
 - **Color Sensor**: A color sensor is required to accurately detect the colors of the tiles to be sorted.
   
 - **Wi-Fi Module**: If the selected microcontroller does not come with integrated Wi-Fi capabilities, an external Wi-Fi module will be required to establish communication between the device and the PC application.
 
-## Key Design Considerations
+# Key Design Considerations
 - **Power Requirements**: Sizing the battery pack to provide adequate power for all components, considering their voltage and current needs.
