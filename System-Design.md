@@ -8,7 +8,7 @@ This section provides an overview of the components used in the **Color Sorter**
   - [Microcontroller Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/PIC24FJ256GA705_family_datasheet.pdf)
 
 ## Servo Motor
-  - Used for moving the tiles into separate boxes after they have been sorted by color. It is an essential part of the mechanical sorting process.
+  - It is an essential part of the mechanical sorting process, used for moving the tiles into separate boxes after they have been sorted by color.
   - Operating voltage: 4.8 V (~5V)
   - Servo can rotate approximately 180 degrees (90 in each direction).
     The operation of the servo motor is controlled by a PWM signal generated from the control board.
