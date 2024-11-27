@@ -33,6 +33,14 @@ The following components are required to complete the system:
 - **Color Sensor**: A color sensor is required to accurately detect the colors of the tiles to be sorted.
   
 - **Wi-Fi Module**: If the selected microcontroller does not come with integrated Wi-Fi capabilities, an external Wi-Fi module will be required to establish communication between the device and the PC application.
+- **MIC5365 SC70-5 package**
 
-# Key Design Considerations
-- **Power Requirements**: Sizing the battery pack to provide adequate power for all components, considering their voltage and current needs.
+# Power Supply Analysis
+
+Power requirements could be met using three 1.5V batteries connected in series. This configuration provides a total voltage of 4.5V, which is sufficient to power the servo motor in our setup.
+However, since the microcontroller operates at 3.3V, directly supplying it with 4.5V could damage it. To prevent this, we opted for a Low Dropout (LDO) regulator, specifically the MIC5365 in the SC70-5 package.
+The MIC5365 was chosen due to its:
+- Input voltage range of 2.5V to 5V, which perfectly accommodates the 4.5V provided by our battery pack.
+- Fixed output voltage of 3.3V, ensuring a safe and stable power supply for the microcontroller.
+- Low dropout voltage (~50mV at 150mA), allowing it to maintain a steady output even as the battery voltage drops over time.
+- Compact size, minimizing the space required on our PCB.
