@@ -4,7 +4,7 @@ This section provides an overview of the components used in the **Color Sorter**
 # Components
 
 ## Microcontroller
-
+![Microcontroller](https://github.com/lukavidic/ColorSorter_B/blob/project/images/PIC24FJ64GA702.png)
   - [Microcontroller Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/PIC24FJ256GA705_family_datasheet.pdf)
 
 ## Servo Motor
