@@ -19,10 +19,16 @@ This section provides an overview of the components used in the **Color Sorter**
   - [Servo Motor Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/servo_datasheet.pdf)
   
 ## LED Light
-Used for status indication or visual cues during the sorting process. Its specific role will depend on the system's final design.
+![Microcontroller](https://github.com/lukavidic/ColorSorter_B/blob/project/images/LED.png)
+
+The HS-F08A module is a compact Light-Emitting Diode component designed for educational and prototyping purposes. It features a single diode mounted on a small PCB, making it easy to integrate into circuits. The diode allows current to flow in only one direction causing it to emit light that is used as an indicator, for lighting, or as part of displays in electronic circuits. Its simple design and clearly labeled pins allow for easy use.
+
+In this project it will be used for visual cues during the sorting process.
 
 ## Button
-Currently available for use as a physical control (e.g. for starting/stopping the sorting process). However, additional buttons may be required for other functionalities.
+![Microcontroller](https://github.com/lukavidic/ColorSorter_B/blob/project/images/HS-KEY1B%20key%20switch%20module.png)
+
+The HS_KEY1B is a compact single-button module designed for STEM projects and DIY electronics. It features a tactile push button for user interaction, mounted on a small PCB for easy integration into circuits. The module includes labeled pins for straightforward wiring and compatibility with microcontrollers. Its lightweight and durable design make it suitable for prototyping and educational applications. Ideal for input tasks, it can be used in projects like user interfaces, signal triggers, or button-controlled operations.
 
 ## Battery Case
 Used to power the system components.
