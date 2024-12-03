@@ -17,12 +17,14 @@ This section provides an overview of the components used in the **Color Sorter**
      - 1.5 ms corresponds to the middle position (0°)
      - 2 ms corresponds to the rightmost position (+90°).
   - [Servo Motor Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/servo_datasheet.pdf)
+
+## Color 10 Click
+![Color 10 Click](https://github.com/lukavidic/ColorSorter_B/blob/project/images/Color%2010%20Click.png)
   
 ## LED Light
 ![Microcontroller](https://github.com/lukavidic/ColorSorter_B/blob/project/images/LED.png)
 
 The HS-F08A module is a compact Light-Emitting Diode component designed for educational and prototyping purposes. It features a single diode mounted on a small PCB, making it easy to integrate into circuits. The diode allows current to flow in only one direction causing it to emit light that is used as an indicator, for lighting, or as part of displays in electronic circuits. Its simple design and clearly labeled pins allow for easy use.
-
 In this project it will be used for visual cues during the sorting process.
 
 ## Button
