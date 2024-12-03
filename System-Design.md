@@ -44,7 +44,9 @@ The __Color 10 Click__ is a compact development board designed to measure ambien
 
 
 ## ESP8266EX - Serial Interface Wi-Fi Module
-![Wi-Fi Module](https://github.com/lukavidic/ColorSorter_B/blob/project/images/WiFi%20module.png)
+![Wi-Fi Module](https://github.com/lukavidic/ColorSorter_B/blob/project/images/ESP8266_ESP-01.png)
+
+- [ESP8266EX Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/ESP8266EX.PDF)
   
 ## LED Light
 ![Microcontroller](https://github.com/lukavidic/ColorSorter_B/blob/project/images/LED.png)
