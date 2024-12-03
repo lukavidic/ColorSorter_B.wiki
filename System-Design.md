@@ -20,6 +20,9 @@ This section provides an overview of the components used in the **Color Sorter**
 
 ## Color 10 Click
 ![Color 10 Click](https://github.com/lukavidic/ColorSorter_B/blob/project/images/Color%2010%20Click.png)
+
+## ESP8266EX - Serial Interface Wi-Fi Module
+![Wi-Fi Module](https://github.com/lukavidic/ColorSorter_B/blob/project/images/WiFi%20module.png)
   
 ## LED Light
 ![Microcontroller](https://github.com/lukavidic/ColorSorter_B/blob/project/images/LED.png)
