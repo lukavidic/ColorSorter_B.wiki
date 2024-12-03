@@ -21,6 +21,28 @@ This section provides an overview of the components used in the **Color Sorter**
 ## Color 10 Click
 ![Color 10 Click](https://github.com/lukavidic/ColorSorter_B/blob/project/images/Color%2010%20Click.png)
 
+The __Color 10 Click__ is a compact development board designed to measure ambient light in RGB and IR spectrums. It uses the __VEML3328__ sensor, which is capable of detecting light intensity across the red, green, blue, and infrared channels, offering a high-resolution output for precise color and light measurements. This Click board communicates via I2C, making it easy to integrate into various microcontroller systems. It can be used for various applications such as environmental monitoring, color sensing, and light-based user interface
+
+- [Color 10 Click Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/Color_10_Click.pdf)
+- [VEML3328 Datasheet](https://github.com/lukavidic/ColorSorter_B/blob/project/docs/VEML3328_datasheet.pdf)
+<h3>Pinout Diagram:</h3>
+
+| Notes        | Pin | MikroBUS™ | MikroBUS™ | Pin | Notes        |
+|--------------|-----|-----------|-----------|-----|--------------|
+|              | NC  | 1 (AN)| 16 (PWM)    | __DI__  | Data Signal Input |
+|              | NC  | 2 (RST)| 15 (INT)    | __DO__  | Data Signal Output|
+|              | NC  | 3 (CS)| 14 (RX)    | NC  |              |
+|              | NC  | 4 (SCK)| 13 (TX)     | NC  |              |
+|              | NC  | 5 (MISO)| 12 (SCL)   | __SCL__ | I2C Clock     |
+|              | NC  | 6 (MOSI)| 11 (SDA)   | __SDA__ | I2C Data      |
+| Power Supply | __3.3V__ | 7 (3.3V)  | 10 (5V) | __5V__   | Power Supply |
+| Ground       |__GND__| 8 (GND)   | 9 (GND) |  __GND__   |Ground       |
+
+<h3>Color 10 Click Schematics:</h3>
+
+![Color 10 Click Schematics](https://github.com/lukavidic/ColorSorter_B/blob/project/images/Color_10_Click_Scheme.png)
+
+
 ## ESP8266EX - Serial Interface Wi-Fi Module
 ![Wi-Fi Module](https://github.com/lukavidic/ColorSorter_B/blob/project/images/WiFi%20module.png)
   
