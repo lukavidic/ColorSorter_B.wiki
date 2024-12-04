@@ -1,5 +1,5 @@
 # Overview
-This section provides an overview of the components used in the **Color Sorter** project. It includes the components currently available, those needed for system functionality, and the missing components that must be sourced.
+This section provides an overview of the components used in the **Color Sorter** project.
 
 # Components
 
