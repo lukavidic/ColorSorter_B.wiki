@@ -15,5 +15,5 @@ The **Color Sorter** project involves the following key components:
 
 # Wiki Structure
 This Wiki includes the following sections:
-- [Task Analysis](Task-Analysis) : Detailed breakdown of project tasks and their requirements.  
-- [Components](Components) : Overview of all hardware components used in the project, with key details from datasheets.
+- [Task Analysis](01_Task-Analysis) : Detailed breakdown of project tasks and their requirements.  
+- [Components](02_Components) : Overview of all hardware components used in the project, with key details from datasheets.
