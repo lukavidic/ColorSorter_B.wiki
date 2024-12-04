@@ -1,3 +1,0 @@
-- [Home](Home)
-- [Task Analysis](Task-Analysis)
-- [Components](Components)
